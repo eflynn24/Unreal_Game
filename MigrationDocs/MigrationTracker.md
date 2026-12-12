@@ -19,9 +19,11 @@ Status key: **Done** = evidence/artifact exists; **In progress** = groundwork ex
 - [x] Push the project scaffold to the new repository's `main` branch; leave the Unity GitHub repository unchanged.
 - [x] Configure Win64-oriented C++ module, Enhanced Input, camera spring arm, movement input dead zone, scroll zoom, right-drag orbit and focus-loss input clearing in the scaffold.
 - [x] Add a versioned `USaveGame` portfolio record foundation with stable business IDs and property/employee/reservation/vehicle/incident records.
-- [x] Select UE 5.8.4 baseline and document the 5.8 Game Animation Sample evaluation.
-- [~] Epic Games Launcher is present, but UE Editor was absent at initial audit. UE 5.8.4 installation has been requested; install it and C++ prerequisites before first `.uproject` launch.
-- [ ] Generate Win64 project files; compile Editor and Game targets; fix compile issues against installed engine.
+- [x] Preserve the current UE 5.8 project baseline on `checkpoint/ue-5.8-baseline` and publish the checkpoint branch.
+- [x] Create a dedicated `migration/ue-5.9-evaluation` branch and set its descriptor association to 5.9.
+- [x] Confirm UE 5.9.0 and Visual Studio 2022 17.14 / MSVC 14.44 / Windows SDK 10.0.26100.0 are installed.
+- [x] Generate UE 5.9 project files and compile Editor and Game targets in the Windows-local test mirror.
+- [~] Editor startup, PIE, animation sample, SaveGame runtime, and Win64 packaging remain pending; UE 5.9 is not yet promoted to production.
 - [ ] Create a temporary test map, verify no input means no movement, test camera collision/zoom/drag and SaveGame round-trip.
 
 ## Phase 3 — Asset transfer
