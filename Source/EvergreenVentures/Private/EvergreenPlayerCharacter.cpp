@@ -69,14 +69,17 @@ void AEvergreenPlayerCharacter::EndPlay(const EEndPlayReason::Type EndPlayReason
 {
 	FCoreDelegates::ApplicationWillDeactivateDelegate.Remove(ApplicationDeactivateHandle);
 	FCoreDelegates::ApplicationHasReactivatedDelegate.Remove(ApplicationReactivateHandle);
-	if (APlayerController* PlayerController = Cast<APlayerController>(GetController()))
+	if (DesktopInputContext)
 	{
-		if (ULocalPlayer* LocalPlayer = PlayerController->GetLocalPlayer())
+		if (APlayerController* PlayerController = Cast<APlayerController>(GetController()))
 		{
-			if (UEnhancedInputLocalPlayerSubsystem* Subsystem =
-				ULocalPlayer::GetSubsystem<UEnhancedInputLocalPlayerSubsystem>(LocalPlayer))
+			if (ULocalPlayer* LocalPlayer = PlayerController->GetLocalPlayer())
 			{
-				Subsystem->RemoveMappingContext(DesktopInputContext);
+				if (UEnhancedInputLocalPlayerSubsystem* Subsystem =
+					ULocalPlayer::GetSubsystem<UEnhancedInputLocalPlayerSubsystem>(LocalPlayer))
+				{
+					Subsystem->RemoveMappingContext(DesktopInputContext);
+				}
 			}
 		}
 	}
@@ -205,10 +208,19 @@ void AEvergreenPlayerCharacter::LookPitch(const FInputActionValue& Value)
 
 void AEvergreenPlayerCharacter::ZoomCamera(const FInputActionValue& Value)
 {
-	if (CameraBoom && FMath::Abs(Value.Get<float>()) > KINDA_SMALL_NUMBER)
+	const float ZoomInput = Value.Get<float>();
+	if (FMath::Abs(ZoomInput) <= KINDA_SMALL_NUMBER)
+	{
+		return;
+	}
+	if (bFirstPerson && FollowCamera)
+	{
+		FollowCamera->SetFieldOfView(FMath::Clamp(FollowCamera->FieldOfView - ZoomInput * 2.5f, 60.0f, 100.0f));
+	}
+	else if (CameraBoom)
 	{
 		CameraBoom->TargetArmLength = FMath::Clamp(CameraBoom->TargetArmLength -
-			Value.Get<float>() * CameraZoomStep, MinimumCameraDistance, MaximumCameraDistance);
+			ZoomInput * CameraZoomStep, MinimumCameraDistance, MaximumCameraDistance);
 	}
 }
 
@@ -219,21 +231,28 @@ void AEvergreenPlayerCharacter::BeginCameraOrbit(const FInputActionValue& Value)
 
 void AEvergreenPlayerCharacter::EndCameraOrbit(const FInputActionValue& Value)
 {
+	static_cast<void>(Value);
 	bCameraOrbitHeld = false;
 }
 
 void AEvergreenPlayerCharacter::TogglePerspective(const FInputActionValue& Value)
 {
+	static_cast<void>(Value);
 	bFirstPerson = !bFirstPerson;
 	if (CameraBoom)
 	{
 		CameraBoom->TargetArmLength = bFirstPerson ? 0.0f : 340.0f;
 		CameraBoom->SocketOffset = FVector(0.0f, 0.0f, bFirstPerson ? 72.0f : 58.0f);
 	}
+	if (FollowCamera && !bFirstPerson)
+	{
+		FollowCamera->SetFieldOfView(90.0f);
+	}
 }
 
 void AEvergreenPlayerCharacter::BeginSprint(const FInputActionValue& Value)
 {
+	static_cast<void>(Value);
 	if (UCharacterMovementComponent* Movement = GetCharacterMovement())
 	{
 		Movement->MaxWalkSpeed = RunSpeed;
@@ -242,6 +261,7 @@ void AEvergreenPlayerCharacter::BeginSprint(const FInputActionValue& Value)
 
 void AEvergreenPlayerCharacter::EndSprint(const FInputActionValue& Value)
 {
+	static_cast<void>(Value);
 	if (UCharacterMovementComponent* Movement = GetCharacterMovement())
 	{
 		Movement->MaxWalkSpeed = WalkSpeed;
