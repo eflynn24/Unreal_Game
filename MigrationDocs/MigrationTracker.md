@@ -16,10 +16,11 @@ Status key: **Done** = evidence/artifact exists; **In progress** = groundwork ex
 ## Phase 2 — Separate Unreal foundation
 
 - [x] Create `EvergreenVentures.uproject` as a distinct UE project for repository `eflynn24/Unreal_Game`.
+- [x] Push the project scaffold to the new repository's `main` branch; leave the Unity GitHub repository unchanged.
 - [x] Configure Win64-oriented C++ module, Enhanced Input, camera spring arm, movement input dead zone, scroll zoom, right-drag orbit and focus-loss input clearing in the scaffold.
 - [x] Add a versioned `USaveGame` portfolio record foundation with stable business IDs and property/employee/reservation/vehicle/incident records.
 - [x] Select UE 5.8.4 baseline and document the 5.8 Game Animation Sample evaluation.
-- [~] Epic Games Launcher is present, but UE Editor was absent at initial audit. Install UE 5.8.4 and C++ prerequisites before first `.uproject` launch.
+- [~] Epic Games Launcher is present, but UE Editor was absent at initial audit. UE 5.8.4 installation has been requested; install it and C++ prerequisites before first `.uproject` launch.
 - [ ] Generate Win64 project files; compile Editor and Game targets; fix compile issues against installed engine.
 - [ ] Create a temporary test map, verify no input means no movement, test camera collision/zoom/drag and SaveGame round-trip.
 

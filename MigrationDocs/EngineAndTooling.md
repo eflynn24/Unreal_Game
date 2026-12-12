@@ -17,6 +17,8 @@ Sources:
 
 - Epic Games Launcher is installed and running on the Windows host.
 - No `UE_5.8.4` or `UnrealEditor.exe` installation was found under `C:\Program Files\Epic Games` during the initial audit. The installed Epic products include RealityScan and Twinmotion, not Unreal Editor.
+- The project was pushed to `eflynn24/Unreal_Game` on `main` (checkpoint `64573d52`). The Unity GitHub repository was not changed.
+- Git LFS is not installed in the current WSL environment. `.gitattributes` marks Unreal binary/source assets for LFS; install and configure Git LFS before adding those files.
 - The Windows project can be created in this repository. Editor compile, PIE, sample-project integration, and Win64 packaging require the Launcher install to finish first.
 - Install UE 5.8.4 with **Windows**, **Visual Studio integration**, and core editor components. Do not add Android, iOS, Linux or server targets for this desktop vertical slice.
 - Required Windows build tools: Visual Studio 2022, C++ desktop development, Game development with C++, Windows 10/11 SDK, and .NET SDK versions requested by the selected engine.
