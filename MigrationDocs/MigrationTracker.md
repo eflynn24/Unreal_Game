@@ -19,16 +19,25 @@ Status key: **Done** = evidence/artifact exists; **In progress** = groundwork ex
 - [x] Push the project scaffold to the new repository's `main` branch; leave the Unity GitHub repository unchanged.
 - [x] Configure Win64-oriented C++ module, Enhanced Input, camera spring arm, movement input dead zone, scroll zoom, right-drag orbit and focus-loss input clearing in the scaffold.
 - [x] Add a versioned `USaveGame` portfolio record foundation with stable business IDs and property/employee/reservation/vehicle/incident records.
-- [x] Select UE 5.8.4 baseline and document the 5.8 Game Animation Sample evaluation.
-- [~] Epic Games Launcher is present, but UE Editor was absent at initial audit. UE 5.8.4 installation has been requested; install it and C++ prerequisites before first `.uproject` launch.
-- [ ] Generate Win64 project files; compile Editor and Game targets; fix compile issues against installed engine.
-- [ ] Create a temporary test map, verify no input means no movement, test camera collision/zoom/drag and SaveGame round-trip.
+- [x] Preserve/publish `checkpoint/ue-5.8-baseline`; the original Unity repo and its remote remain unchanged.
+- [x] Confirm UE 5.8.4 and 5.9.0 installs, VS 2022 17.14 / MSVC 14.44, and Windows SDK 10.0.22621.0.
+- [x] Set both 5.8.4 targets to `BuildSettingsVersion.V7`, the version UBT recommends for this engine.
+- [x] Generate UE 5.8.4 Win64 project files and compile Editor + Game targets in a Windows-local NTFS mirror.
+- [x] Keep UE 5.9 in the separate `migration/ue-5.9-evaluation` branch; both targets compile there, but PIE and packaged behavior remain unverified.
+- [ ] Open UE 5.8.4 Editor, create a developer-only test map, validate PIE input/camera and SaveGame round-trip.
+- [x] Launch UE 5.8.4 from the Windows-local project mirror; editor initialization completed in 5.85 s and the transient `Untitled_1` map check reported 0 errors / 0 warnings. This is editor-startup validation only; no saved map or PIE session has been created.
 
 ## Phase 3 — Asset transfer
 
 - [x] Create Unity GUID-aware asset inventory script and a Unity Editor scene hierarchy/transform/material/mesh/Avatar/Terrain metadata exporter.
-- [ ] Run the Unity exporter and save scene interchange plus runtime business registry/roads.
-- [ ] Export source meshes/material maps/terrain/character animations in the transfer matrix.
+- [x] Expand Unity source audit to 133 C# files, 13 scenes (8 build-enabled), system dependencies, functionality parity, and economy rules.
+- [x] Add disposable Unity export-copy helper so the original repo/worktree is never modified by adding the Editor exporter.
+- [x] Extend exporter with loaded Play Mode snapshots, component/collider/light data, local/world transforms, source asset copies with hashes, generated-mesh OBJ fallback, material metadata, terrain height/alphamap data, and runtime world registry capture.
+- [x] Add a UE Editor Python placement importer with stable source ID tags and scene-scoped reimport cleanup.
+- [ ] Install/open Unity 6.0.23f1 Editor in the disposable NTFS export copy, compile the exporter, and save serialized scene interchange plus runtime business registry/roads. Unity Editor executable is not currently installed at the standard Unity Hub paths.
+- [ ] Run ForestMotel in Play Mode and capture runtime-generated world geometry after its builders finish.
+- [ ] Run the UE importer on that real export; verify a known motel object, source assets, materials, collision, and terrain before full scene transfer.
+- [ ] Export original source materials/textures/terrain/character animations in the transfer matrix, then complete asset-level credit/license review.
 - [ ] Complete attribution mapping and ensure all source licenses permit UE transfer and planned redistribution.
 - [ ] Import motel architecture, rooms, reception, furniture, roads, vehicles, forest, caretaker, guests, staff and audio.
 - [ ] Reconstruct material instances, collision and LODs; compare transfer with Unity capture.

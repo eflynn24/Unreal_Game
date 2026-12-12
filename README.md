@@ -6,20 +6,21 @@ This is a **separate Unreal project**. The original Unity project and its GitHub
 
 - Unreal project: `EvergreenVentures.uproject` (native C++ project, Win64 target, Unreal Engine 5.8 association).
 - C++ foundation: third-person input/camera shell and versioned portfolio save subsystem.
-- Migration tools: Unity asset inventory generator and a Unity Editor scene hierarchy exporter.
+- UE 5.8.4 Editor and Game targets compile in a Windows-local mirror; Editor startup/map check succeeded with no map-check warnings. Play In Editor and packaged behavior are still pending.
+- Migration tools: asset and gameplay inventory generators, isolated Unity export-copy helper, Unity scene/runtime-world exporter, coordinate converter, and Unreal Editor placement importer.
 - Migration data: 889 Unity assets inventoried with Unity GUIDs, candidate transfer actions, and license review notes.
-- Content and gameplay: not yet imported or playable. The engine/editor must be installed to generate project files, compile, author assets/Blueprints, and validate in PIE.
+- Content and gameplay: not yet imported or playable. Unity Editor 6.0.23f1 was not found on the computer, so actual Unity scene export and runtime capture remain blocked until it is installed or its executable path is supplied.
 
 ## Engine selection
 
-This project targets the **UE 5.8 line** (`EngineAssociation: 5.8`). Epic released UE 5.9 on December 10, 2026, so it is only two days old at this migration checkpoint. UE 5.8.4 is the selected starting point because it is the latest 5.8 hotfix and the Game Animation Sample has a 5.8 release. Re-evaluate the engine and plugin matrix after the first vertical slice; do not convert the project to 5.9 until it builds, runs the sample, and preserves the migration content. See `MigrationDocs/EngineAndTooling.md`.
+This migration branch targets the **UE 5.8 line** (`EngineAssociation: 5.8`), verified against UE 5.8.4. UE 5.9.0 remains isolated in `migration/ue-5.9-evaluation`; do not let that evaluation block the motel migration. See `MigrationDocs/EngineAndTooling.md`.
 
 ## Open on Windows
 
-1. Install Unreal Engine **5.8.4** through Epic Games Launcher and install Visual Studio 2022 with the C++ desktop/game workloads and Windows SDK.
-2. Right-click `EvergreenVentures.uproject` and choose **Generate Visual Studio project files**.
+1. Use Unreal Engine **5.8.4** and a Windows-local NTFS checkout; the WSL UNC path cannot write UBT solution metadata.
+2. Generate Visual Studio project files from the `.uproject`.
 3. Build `EvergreenVenturesEditor` in Development Editor / Win64, then open the `.uproject` in Unreal Editor.
-4. Add a project map and Blueprint child classes only after the C++ target compiles cleanly.
+4. Keep generated developer maps isolated; reconstruct the motel from the Unity scene export rather than replacing it with a generic environment.
 
 The project currently has no `.umap` or content assets, so a successful editor build alone will not constitute the motel vertical slice. Migration acceptance and the next checkpoints are in `MigrationDocs/MigrationTracker.md`.
 

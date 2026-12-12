@@ -1,0 +1,24 @@
+rule_id,category,scope,value_or_formula,unity_source,parity_notes
+property-roadside,property_offer,Roadside Motel,"propertyId=101; rooms=8; purchase=0; rate=65; openingCapital=230",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs,Stable save ID and first-day starting offer
+property-budget,property_offer,Riverside Hotel,"propertyId=205; rooms=20; purchase=1750; baseRate=85; openingCapital=625",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs; RiversideHotelLayout.cs,Room tiers charge 85/108/136
+property-business,property_offer,Evergreen Lodge & Suites,"propertyId=310; rooms=44; purchase=3400; baseRate=129; openingCapital=1200",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs; EvergreenLayout.cs,Room tiers charge 129/149/175/219
+property-boutique,property_offer,Boutique Hotel,"propertyId=420; rooms=60; purchase=6800; baseRate=118; openingCapital=980; requires=310",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs,Layout=Dashboard; offer shell only, not a completed playable hotel
+property-luxury,property_offer,Grand Evergreen Hotel,"propertyId=550; rooms=72; purchase=16800; baseRate=185; openingCapital=4200",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs; UpscaleHotelLayout.cs,Room tiers charge 185/225/285/365
+motel-default,property_operations,Roadside Motel,"startingCash=230; defaultNightlyRate=65; base active room count=8; service array capacity=12",Desert Lantern Unity/Assets/Scripts/MotelService.cs,Do not confuse domain max capacity with current physical room count
+staff-wage,employee_cost,Hotel and motel staff,"25 per in-game day/shift accounting; role wage uses MotelService.StaffWage",Desert Lantern Unity/Assets/Scripts/MotelService.Operations.cs,Test existing shift cadence before mapping to UE clock
+staff-hire,employee_cost,Standard staff,"55 one-time hiring cost",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs,Employee count and property ownership are separately stored
+bellhop-hire,employee_cost,Bellhop,"55 one-time hiring cost",Desert Lantern Unity/Assets/Scripts/MotelService.cs,Preserve tutorial-required hire timing
+food-staff-wage,employee_cost,Restaurant cook/server,"16 daily wage each; hire cost 38 each",Desert Lantern Unity/Assets/Scripts/MotelService.Expansion.cs; PropertyView.Expansion.cs,Only active when food service is operated
+loan-offers,financing,Roadside motel working capital,"offers=180|400|800",Desert Lantern Unity/Assets/Scripts/MotelService.PropertyCare.cs,One active balance at a time
+loan-small,financing,Balance <= 180,"principal=min(18,balance) per day; interest=2 per day",Desert Lantern Unity/Assets/Scripts/MotelService.PropertyCare.cs,Daily payment is principal plus interest
+loan-medium,financing,Balance <= 400,"principal=min(40,balance) per day; interest=5 per day",Desert Lantern Unity/Assets/Scripts/MotelService.PropertyCare.cs,Daily payment is principal plus interest
+loan-large,financing,Balance > 400,"principal=min(80,balance) per day; interest=8 per day",Desert Lantern Unity/Assets/Scripts/MotelService.PropertyCare.cs,Daily payment is principal plus interest
+motel-utility,operating_expense,Roadside motel per-day invoice,"electricity=4+occupiedRooms; water=3+occupiedRooms; internet=3",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.cs,Occupancy changes operating expenses
+hotel-utility,operating_expense,Portfolio hotels per-day invoice,"electricity=8+rooms/3 (+25 for property 310); water=5+rooms/2-rooms/3 (+22 for property 310); internet=3",Desert Lantern Unity/Assets/Scripts/CountyPortfolio.Finances.cs,Integer division follows C# semantics
+furniture-bedding,upgrade,Premium bedding/lobby bench,"price=34; quality=14",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Improves room quality and future nightly rate
+furniture-lamp,upgrade,Reading lamp/reception artwork,"price=29; quality=9",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Improves room/reception quality
+furniture-chair,upgrade,Guest chair/reception display,"price=42; quality=12",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Improves room/reception quality
+marketing,upgrade,Roadside motel advertising,"cost=40",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Affects demand while active
+annex-land,upgrade,Roadside motel neighboring parcel,"cost=250",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Current acquisition rule requires existing operational qualification
+rate-range,pricing,Roadside motel listed rate,"40 to 110 in steps of 5; base 65",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Room furnishings and promotion can modify billed price
+promotion,pricing,Roadside motel promotion,"10 off calculated nightly rate",Desert Lantern Unity/Assets/Scripts/MotelService.Management.cs,Preserve snapshot rate on existing bookings

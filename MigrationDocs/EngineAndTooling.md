@@ -1,37 +1,44 @@
-# Engine and toolchain decision
+# Engine and toolchain baseline
 
-## Selected baseline
+## Production migration branch
 
-Target UE 5.8.4 / Win64. The `.uproject` engine association is `5.8`, which is the launcher/editor association rather than a pin to a hotfix build. When installed, verify the editor reports 5.8.4 before opening the project.
+The production migration line stays on the UE 5.8 branch, which resolves to the installed **UE 5.8.4** hotfix. `EvergreenVentures.uproject` uses the launcher association `5.8`; both targets use `BuildSettingsVersion.V7`, as recommended by UE 5.8.4 UBT. The published rollback checkpoint is `checkpoint/ue-5.8-baseline`.
 
-Epic announced UE 5.9 on December 10, 2026. It adds rendering, worldbuilding, animation, AI workflow, and browser-target features; some of the new features are Experimental. Since the target is a **native Windows desktop build**, browser packaging is not a migration requirement. The 5.9 release is too new to use as the baseline before checking this project's plugin and sample compatibility. 5.8.4 was released as a hotfix on October 20, 2026, and the Game Animation Sample is available on the 5.8 line.
+## Verified local environment
 
-Sources:
+- UE 5.8.4: `C:\Program Files\Epic Games\UE_5.8`; `Build.version` changelist `58902052`.
+- UE 5.9.0: `C:\Program Files\Epic Games\UE_5.9`; changelist `61469031`. It is isolated on `migration/ue-5.9-evaluation`.
+- Visual Studio 2022 `17.14.37930.15`, MSVC `14.44.35207`.
+- Windows SDK `10.0.22621.0` was selected by UE 5.8.4; `10.0.26100.0` is also installed.
+- UBT generated the UE 5.8 project files and compiled both `EvergreenVenturesEditor Win64 Development` and `EvergreenVentures Win64 Development` from `C:\Users\elain\UnrealBuild\EvergreenVentures58`.
+- UE 5.8.4 editor startup was exercised headlessly against that NTFS mirror. The log reports engine version `5.8.4-58902052`, editor startup in 5.85 s, and a transient empty-map check with 0 errors / 0 warnings. `-quit` did not terminate the editor process within the 25 s guard, so this is startup/map-check evidence only, not PIE or shutdown evidence.
+- UE 5.9 Editor and Game targets also compiled in its separate local mirror. This is compatibility evidence only; that branch is not promoted.
+- Generating project files under the WSL UNC checkout fails while writing Windows OLE solution metadata (`StgCreateDocfile`). Run the Windows editor and UBT from an NTFS checkout. Keep the Unreal repository and authoritative Git history in this workspace; synchronize through Git rather than editing the WSL path from Editor.
+- Project files report that Visual Studio 2022 cannot load .NET 10 automation projects. UBT still builds the C++ game and editor targets using the installed VS 2022 MSVC toolchain. Keep the editor build as the source of truth; do not attempt to build engine automation C# projects in VS 2022.
 
-- [UE 5.9 release announcement](https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available)
-- [UE 5.8.4 hotfix notes](https://forums.unrealengine.com/t/5-8-4-hotfix-released/2842775)
-- [Game Animation Sample documentation for UE 5.8](https://dev.epicgames.com/documentation/unreal-engine/game-animation-sample-project-in-unreal-engine?lang=en-US)
-- [Epic's Game Animation Sample listing](https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016)
+## Plugin and sample audit
 
-## Machine audit
+| System | Evidence | Status and migration choice |
+| --- | --- | --- |
+| Enhanced Input | Plugin manifest exists in UE 5.8.4 and the project Editor/Game targets compiled with it enabled. | Keep for native keyboard/mouse input. |
+| Chaos Vehicles | Plugin manifest exists; project targets compile with the dependency. | Use for one shared player/AI vehicle system; driving behavior still needs PIE validation. |
+| PCG | Plugin manifest exists and is enabled in the descriptor. | Use selectively for forest dressing after importing the actual world placement data. |
+| MetaHuman / RigLogic | MetaHuman Animator, Character, and RigLogic plugin manifests exist in UE 5.8.4. Epic describes MetaHuman as native from 5.8. | Verify installed MetaHuman Core Data and assembly requirements before evaluation. Keep the caretaker's existing identity as the reference; UAF-specific features are experimental. |
+| Model Context Protocol | The experimental ModelContextProtocol plugin manifest is present in UE 5.8.4. UE 5.9's official MCP docs explicitly list Codex as a compatible local HTTP client. | Optional editor-only workflow; the 5.9 evaluation will check Codex config generation and available toolsets. Do not include editor MCP in packaged builds or use asset-writing tools without reviewing resulting diffs. |
+| Game Animation Sample | Epic's current sample material documents the UE 5.8 update; the listing offers motion-matched locomotion and 500+ UE mannequin-retargetable animations. | Download/open as a separate project, check its descriptor, dependencies, license, and PIE behavior, then migrate only needed assets/graphs. The sample is not yet downloaded. |
+| City Sample | Epic provides current City Sample / PCG documentation; the sample package itself has not been downloaded. | Use as a reference for traffic, crowds, and procedural city systems. Avoid importing the full high-cost sample city into Evergreen County. Check the actual Fab engine version before opening. |
+| Browser target | UE 5.9 has experimental WebAssembly/WebGPU support for code projects; it requires the specified Emscripten SDK and browser GPU support. | Separate future experiment. Native Win64 is the current acceptance build; the Unity WebGL build remains preserved as the reference. |
 
-- Epic Games Launcher is installed and running on the Windows host.
-- No `UE_5.8.4` or `UnrealEditor.exe` installation was found under `C:\Program Files\Epic Games` during the initial audit. The installed Epic products include RealityScan and Twinmotion, not Unreal Editor.
-- The project was pushed to `eflynn24/Unreal_Game` on `main` (checkpoint `64573d52`). The Unity GitHub repository was not changed.
-- Git LFS is not installed in the current WSL environment. `.gitattributes` marks Unreal binary/source assets for LFS; install and configure Git LFS before adding those files.
-- The Windows project can be created in this repository. Editor compile, PIE, sample-project integration, and Win64 packaging require the Launcher install to finish first.
-- Install UE 5.8.4 with **Windows**, **Visual Studio integration**, and core editor components. Do not add Android, iOS, Linux or server targets for this desktop vertical slice.
-- Required Windows build tools: Visual Studio 2022, C++ desktop development, Game development with C++, Windows 10/11 SDK, and .NET SDK versions requested by the selected engine.
+## Validation still required
 
-## Plugin plan
+The project remains a code scaffold without imported gameplay content or a saved motel map. Next, create an isolated developer test map, verify PIE input/camera and SaveGame behavior, then export/import the actual Unity motel scene. Do not replace production motel architecture with the test map. The UE 5.9 branch still needs the same editor, PIE, package, and sample checks before any production decision. Unity Editor 6.0.23f1 is not installed at the standard Hub paths found on this computer, so Unity-side exporter compilation and runtime scene capture await that editor installation or its exact executable path.
 
-Enabled in the project descriptor: Enhanced Input, Chaos Vehicles, and PCG. Module dependencies currently include UMG, AI Module, Navigation System, and Chaos Vehicles.
+## References
 
-Verify these components against the installed 5.8.4 build before authoring content:
-
-- World Partition and Landscape are engine systems; use them for county streaming after the motel slice is stable.
-- Chaos Vehicles is required for player and valet vehicles; keep one shared vehicle pawn/controller model.
-- AI Navigation is required for customers, employees, security and law enforcement.
-- The 5.8 Game Animation Sample should be obtained through the authorized Epic/Fab account, opened as a separate sample, and evaluated before migrating its relevant animation assets/graphs. Do not copy its entire sample city or replace the caretaker identity without review.
-- IK Rig, IK Retargeter, Control Rig, Motion Matching/Pose Search and MetaHuman features must be verified against the sample's actual 5.8 plugin manifest. Do not enable guessed plugin names in the production descriptor.
-- No marketplace/Fab content has been downloaded or added to this repository yet.
+- [UE 5.8.4 hotfix release](https://forums.unrealengine.com/t/5-8-4-hotfix-released/2842775)
+- [Game Animation Sample update for UE 5.8](https://www.unrealengine.com/tech-blog/download-the-latest-game-animation-sample-project-now-updated-for-ue-5-8)
+- [Game Animation Sample listing](https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016)
+- [MetaHuman plugin overview](https://dev.epicgames.com/documentation/metahuman/plugins-overview)
+- [City Sample documentation](https://dev.epicgames.com/documentation/unreal-engine/city-sample-project-unreal-engine-demonstration)
+- [UE 5.9 Unreal MCP documentation](https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor)
+- [UE 5.9 WebAssembly packaging](https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project-for-webassembly)
