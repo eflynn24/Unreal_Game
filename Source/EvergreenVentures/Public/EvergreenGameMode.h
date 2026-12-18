@@ -11,4 +11,6 @@ class EVERGREENVENTURES_API AEvergreenGameMode : public AGameModeBase
 
 public:
 	AEvergreenGameMode();
+	virtual AActor* ChoosePlayerStart_Implementation(AController* Player) override;
+	virtual void RestartPlayer(AController* NewPlayer) override;
 };

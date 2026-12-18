@@ -1,0 +1,904 @@
+{
+  "phone": [
+    [
+      "Protagonist",
+      "Desert Lantern Motel. How can I help you?"
+    ],
+    [
+      "Claire",
+      "Hi. Is the owner available?"
+    ],
+    [
+      "Protagonist",
+      "Speaking."
+    ],
+    [
+      "Claire",
+      "No, sorry. I meant the previous owner."
+    ],
+    [
+      "Protagonist",
+      "They passed away recently. I've taken over the property."
+    ],
+    [
+      "Claire",
+      "Oh. I'm sorry. I hadn't heard."
+    ],
+    [
+      "Protagonist",
+      "Was there something I could help you with?"
+    ],
+    [
+      "Claire",
+      "Possibly. My name is Claire Hayes. I'm a journalist with the local paper. Your relative and I had been speaking about an old story."
+    ],
+    [
+      "Protagonist",
+      "What kind of story?"
+    ],
+    [
+      "Claire",
+      "A missing person. Someone who stayed at your motel a long time ago."
+    ],
+    [
+      "Protagonist",
+      "I don't know anything about that."
+    ],
+    [
+      "Claire",
+      "I wouldn't expect you to. But your relative mentioned finding something in the old guest records. We were supposed to meet again."
+    ],
+    [
+      "Protagonist",
+      "Did they tell you what they found?"
+    ],
+    [
+      "Claire",
+      "Not over the phone."
+    ],
+    [
+      "Claire",
+      "Would you be willing to meet sometime? I'd rather explain it in person."
+    ]
+  ],
+  "invitation": [
+    [
+      "Claire",
+      "There's a diner on Main Street. Evelyn's. Most people around here know it. Would you be able to meet me there?"
+    ],
+    [
+      "Protagonist",
+      "When?"
+    ],
+    [
+      "Claire",
+      "Whenever you're free. I'm usually there in the afternoons."
+    ]
+  ],
+  "question": [
+    [
+      "Claire",
+      "I'm trying to establish what happened after the guest checked out. Your relative thought the old records might help."
+    ],
+    [
+      "Protagonist",
+      "And you think they're still here?"
+    ],
+    [
+      "Claire",
+      "I hope so. We can talk about it when you're ready."
+    ]
+  ],
+  "evelyn_entry": [
+    [
+      "Evelyn",
+      "Take a seat anywhere, sweetheart. I'll be right with you."
+    ]
+  ],
+  "evelyn": [
+    [
+      "Evelyn",
+      "I'll be with you in a—"
+    ],
+    [
+      "Evelyn",
+      "Oh, my God."
+    ],
+    [
+      "Protagonist",
+      "Evelyn?"
+    ],
+    [
+      "Evelyn",
+      "They told me you might be coming, but I didn't think..."
+    ],
+    [
+      "Evelyn",
+      "Look at you. You're all grown up."
+    ],
+    [
+      "Protagonist",
+      "I'm sorry. I don't really remember much about being here."
+    ],
+    [
+      "Evelyn",
+      "That's alright, sweetheart. You were little."
+    ],
+    [
+      "Evelyn",
+      "Sit down. Let me bring you something to eat."
+    ],
+    [
+      "Evelyn",
+      "Your relative and I were exceptionally close. I used to see them nearly every day."
+    ],
+    [
+      "Evelyn",
+      "The motel was much more successful then. Full through the summer, with families who came back year after year."
+    ],
+    [
+      "Evelyn",
+      "Now, a lot of people are depending on the redevelopment for work. It's hard to argue with someone who needs to pay the bills."
+    ],
+    [
+      "Evelyn",
+      "In those last months, your relative grew so withdrawn. They stopped telling me what was worrying them. I wish I'd pushed a little harder."
+    ]
+  ],
+  "evelyn_topic_0": [
+    [
+      "Evelyn",
+      "The motel used to be full through the summer. Workers, families, people who came back every year. Your relative knew their names."
+    ],
+    [
+      "Evelyn",
+      "In those last months, they stopped coming in so often. When they did, they seemed to be listening for something I couldn't hear."
+    ]
+  ],
+  "evelyn_topic_1": [
+    [
+      "Evelyn",
+      "Vale calls it a new beginning. For some people it might be. The diner needs repairs, and there are families counting on the jobs."
+    ],
+    [
+      "Evelyn",
+      "It is hard to ask someone to turn down a wage because you don't trust the person offering it."
+    ]
+  ],
+  "evelyn_topic_2": [
+    [
+      "Evelyn",
+      "The industrial facility supported this town for years. When it closed, people made arrangements to get by."
+    ],
+    [
+      "Evelyn",
+      "Some of those arrangements lasted much longer than anyone expected."
+    ]
+  ],
+  "evelyn_bye": [
+    [
+      "Protagonist",
+      "I should probably go meet Claire."
+    ],
+    [
+      "Evelyn",
+      "Go on, then. I'll bring you some coffee. First one's on the house."
+    ]
+  ],
+  "evelyn_return": [
+    [
+      "Evelyn",
+      "Good to see you again. Coffee's on, if you've got a minute."
+    ]
+  ],
+  "evelyn_return_bye": [
+    [
+      "Evelyn",
+      "Anytime, sweetheart. You know where to find me."
+    ]
+  ],
+  "diner": [
+    [
+      "Claire",
+      "You're the new owner of the motel, right?"
+    ],
+    [
+      "Protagonist",
+      "Word travels fast around here."
+    ],
+    [
+      "Claire",
+      "There isn't much else for it to do. I'm Claire Hayes, with the local paper."
+    ],
+    [
+      "Claire",
+      "I've been working on a story about some of the properties Vale's been trying to acquire. Yours is particularly interesting."
+    ],
+    [
+      "Protagonist",
+      "Why?"
+    ],
+    [
+      "Claire",
+      "Your relative and I spoke a few times. They were going to help me with something, but... Obviously, things didn't work out."
+    ],
+    [
+      "Claire",
+      "I'm looking for old guest registration records, business correspondence, and anything relating to a man named Daniel Ward."
+    ],
+    [
+      "Protagonist",
+      "Who was he?"
+    ],
+    [
+      "Claire",
+      "A guest at your motel. He disappeared years ago."
+    ],
+    [
+      "Protagonist",
+      "And you think there are records of that?"
+    ],
+    [
+      "Claire",
+      "I think your relative knew more than they were comfortable telling me."
+    ]
+  ],
+  "diner_q_0": [
+    [
+      "Protagonist",
+      "Who was Daniel Ward?"
+    ],
+    [
+      "Claire",
+      "From what I could pull from the old files, she was just passing through—a visitor with no apparent lasting ties to Pine Hollow or anywhere nearby."
+    ]
+  ],
+  "diner_q_1": [
+    [
+      "Protagonist",
+      "Why did they contact you?"
+    ],
+    [
+      "Claire",
+      "I'd written a few pieces on unresolved local stories over the years. Your relative said they wanted someone who knew how to check old public records without making a scene."
+    ]
+  ],
+  "diner_q_2": [
+    [
+      "Protagonist",
+      "What did the police find?"
+    ],
+    [
+      "Claire",
+      "Not much that held together. The original investigation produced conflicting accounts about when she left and which direction she was headed, and no definitive explanation."
+    ]
+  ],
+  "diner_q_3": [
+    [
+      "Protagonist",
+      "Have you spoken to Walter?"
+    ],
+    [
+      "Claire",
+      "I know who Walter is, and I've seen him around town, but I haven't formally interviewed him. I figured it made more sense to talk to you first."
+    ]
+  ],
+  "diner_q_4": [
+    [
+      "Protagonist",
+      "Why are you still interested in this?"
+    ],
+    [
+      "Claire",
+      "Because someone vanished after checking into a quiet motel, and everyone just moved on. Whatever happened to Daniel Ward, her disappearance deserves a serious investigation."
+    ]
+  ],
+  "diner_q_5": [
+    [
+      "Protagonist",
+      "What aren't you telling me?"
+    ],
+    [
+      "Claire",
+      "I'm not holding back a secret conclusion, if that's what you mean. I still have unanswered questions of my own, especially why your relative stopped answering, but I don't speculate without evidence."
+    ]
+  ],
+  "diner_stance_0": [
+    [
+      "Protagonist",
+      "If my relative thought this mattered, I want to help figure it out."
+    ],
+    [
+      "Claire",
+      "I appreciate that. Having someone inside the motel who's actually willing to look means a lot."
+    ]
+  ],
+  "diner_stance_1": [
+    [
+      "Protagonist",
+      "I have plenty of questions, but I want to see what the facts show."
+    ],
+    [
+      "Claire",
+      "Good. Stick to what you can verify on paper—that's the only way this goes anywhere."
+    ]
+  ],
+  "diner_stance_2": [
+    [
+      "Protagonist",
+      "Twelve years is a long time. It's easy to see patterns where there aren't any."
+    ],
+    [
+      "Claire",
+      "Fair enough. I'm not asking you to take my word for it—only to look if you're willing."
+    ]
+  ],
+  "diner_stance_3": [
+    [
+      "Protagonist",
+      "I just inherited a struggling motel. I don't want old rumors dragged onto my doorstep."
+    ],
+    [
+      "Claire",
+      "I hear you. The last thing I want is to make trouble for you while you're trying to keep the place afloat."
+    ]
+  ],
+  "diner_request": [
+    [
+      "Claire",
+      "Will you look through the motel's records? You decide what you are willing to share."
+    ]
+  ],
+  "diner_decision_0": [
+    [
+      "Protagonist",
+      "I'll look through the records."
+    ],
+    [
+      "Claire",
+      "Thank you. Whenever you get a chance between guests, let me know what turns up."
+    ]
+  ],
+  "diner_decision_1": [
+    [
+      "Protagonist",
+      "I'll look, but I'm keeping anything I find."
+    ],
+    [
+      "Claire",
+      "Understood. It's your property and your family's paperwork. Keep my card in case you decide to share."
+    ]
+  ],
+  "diner_decision_2": [
+    [
+      "Protagonist",
+      "I'd rather speak with Walter first."
+    ],
+    [
+      "Claire",
+      "That makes sense—he's been at the motel longer than anyone. See what he remembers, and my offer still stands."
+    ]
+  ],
+  "diner_decision_3": [
+    [
+      "Protagonist",
+      "I'm not getting involved right now."
+    ],
+    [
+      "Claire",
+      "I understand. You've got enough on your plate with the motel. If you ever change your mind, you know where to find me."
+    ]
+  ],
+  "claire_return": [
+    [
+      "Claire",
+      "No rush. Take a look through the archived records when you can. We'll work from what you find."
+    ]
+  ],
+  "claire_followup": [
+    [
+      "Claire",
+      "You're back. Did you get a chance to go through those archived registers?"
+    ]
+  ],
+  "claire_followup_0": [
+    [
+      "Protagonist",
+      "I found a loose receipt for Daniel Ward in Room 107. The checkout date doesn't match the guest register."
+    ],
+    [
+      "Claire",
+      "A loose receipt with a different checkout date... That's why your relative reached out. Thank you for trusting me with this."
+    ]
+  ],
+  "claire_followup_1": [
+    [
+      "Protagonist",
+      "I looked through the boxes, but I'm keeping what I found to myself for now."
+    ],
+    [
+      "Claire",
+      "Alright. I won't push. If you decide you want another pair of eyes on it later, I'll be around."
+    ]
+  ],
+  "walter_town": [
+    [
+      "Protagonist",
+      "A journalist named Claire Hayes just called. She wants to meet at Evelyn's Diner on Main Street."
+    ],
+    [
+      "Walter",
+      "Claire writes for the Pine Hollow Post. Good head on her shoulders. Take the road east into town—Evelyn's is right on Main Street."
+    ],
+    [
+      "Walter",
+      "I marked the county roads and Evelyn's Diner on your map. Take your car whenever you're ready; the motel will be here when you get back."
+    ]
+  ],
+  "walter_emily": [
+    [
+      "Protagonist",
+      "Walter, do you remember a guest named Daniel Ward from about twelve years ago?"
+    ],
+    [
+      "Walter",
+      "Daniel Ward... That's a name I haven't heard in a long time. Quiet woman, stayed in Room 107 for a night or two before the police started asking around."
+    ],
+    [
+      "Protagonist",
+      "Claire Hayes thinks my relative found something off in the old guest books."
+    ],
+    [
+      "Walter",
+      "Your relative spent weeks going through those office boxes before they passed. Never told me what bothered them—just said the dates didn't line up."
+    ]
+  ],
+  "story_show_envelope": [
+    [
+      "Evelyn",
+      "They gave this to Walter?"
+    ],
+    [
+      "Protagonist",
+      "Apparently."
+    ],
+    [
+      "Evelyn",
+      "I told them not to involve you."
+    ],
+    [
+      "Protagonist",
+      "Involve me in what?"
+    ],
+    [
+      "Evelyn",
+      "Not here."
+    ],
+    [
+      "Evelyn",
+      "Come back another time, when the diner's closed. There are things I should have said a long time ago."
+    ]
+  ],
+  "story_claire_question": [
+    [
+      "Protagonist",
+      "What are you actually investigating?"
+    ],
+    [
+      "Claire",
+      "Property acquisitions, financial arrangements, and what happened to Daniel Ward. I can show you the facts I have. I won't pretend the gaps are proof."
+    ],
+    [
+      "Claire",
+      "Daniel asked questions about the industrial facility. Then he vanished, and some of the people he spoke to stopped talking."
+    ]
+  ],
+  "story_envelope": [
+    [
+      "Walter",
+      "Your relative asked me to give you this. An envelope, and the key to the old storage cabinet."
+    ],
+    [
+      "Protagonist",
+      "You waited until now?"
+    ],
+    [
+      "Walter",
+      "I thought you should have a little time to find your feet first."
+    ],
+    [
+      "Previous owner's note",
+      "If Evelyn still has the diner, show her this. Ask about the room we never closed. I should have told you myself."
+    ],
+    [
+      "Walter",
+      "The diner is in town. Take your car; the county roads lead to Main Street."
+    ]
+  ],
+  "story_registration": [
+    [
+      "Guest registration — Room 107",
+      "Daniel Ward. Arrival recorded. Departure blank. The reservation was never formally closed."
+    ],
+    [
+      "Protagonist",
+      "No checkout signature. No forwarding address. Someone kept this page separate from the other registers."
+    ]
+  ],
+  "story_storage_locked": [
+    [
+      "Storage cabinet",
+      "The old cabinet is locked. Walter's envelope contains the key."
+    ]
+  ],
+  "story_maintenance": [
+    [
+      "Room 107 maintenance log",
+      "107 — Do not clear belongings. Authorization: W. Bennett."
+    ],
+    [
+      "Protagonist",
+      "These entries continued long after Daniel was supposed to have disappeared. Walter was still authorizing access."
+    ]
+  ],
+  "story_payments": [
+    [
+      "Historical financial statement",
+      "Room 107 — unavailable for reservations. Holding payments received from Northwood Property Holdings."
+    ],
+    [
+      "Protagonist",
+      "The room kept generating payments, even though nobody could book it. These are old payments, not current guest charges."
+    ]
+  ],
+  "story_walter_room": [
+    [
+      "Walter",
+      "There were things in that room that belonged to someone."
+    ],
+    [
+      "Protagonist",
+      "Daniel Ward?"
+    ],
+    [
+      "Protagonist",
+      "Why were people still paying for the room after he disappeared?"
+    ],
+    [
+      "Walter",
+      "You need to understand something. Not everything that happened here was a business transaction."
+    ],
+    [
+      "Protagonist",
+      "Then what was it?"
+    ],
+    [
+      "Walter",
+      "I think that's enough for tonight."
+    ]
+  ],
+  "story_adrian_offer": [
+    [
+      "Adrian",
+      "Adrian Vale. I hope I'm not arriving too early. Welcome to the neighborhood."
+    ],
+    [
+      "Adrian",
+      "Your relative and I never quite agreed on what this property could become. I'd like us to start with a conversation."
+    ],
+    [
+      "Adrian",
+      "We can provide $1,500 in financing. In return, Vale receives fifteen percent of the profits from any new commercial venture we help you establish."
+    ],
+    [
+      "Adrian",
+      "The written proposal lists our acquisition partners, including Northwood Property Holdings. Take your time with it."
+    ]
+  ],
+  "story_connection": [
+    [
+      "Protagonist",
+      "Northwood Property Holdings paid to keep Room 107 unavailable. Now it is one of the businesses involved in Vale's redevelopment."
+    ],
+    [
+      "Protagonist",
+      "The documents establish a financial connection. They don't tell me why Daniel disappeared, or who knew what."
+    ]
+  ],
+  "story_revelation": [
+    [
+      "Journal",
+      "The same name appears in the old motel statements and the current acquisition proposal. Who should learn about this connection?"
+    ]
+  ],
+  "story_reveal_claire": [
+    [
+      "Protagonist",
+      "Northwood paid for Room 107 after Daniel vanished. It's in the redevelopment proposal too."
+    ],
+    [
+      "Claire",
+      "Let me copy the dates. This gives us something to check against the public records. A connection is a lead, not the whole story."
+    ],
+    [
+      "Protagonist",
+      "Was Daniel investigating the past, or something still happening?"
+    ],
+    [
+      "Claire",
+      "That's the question we need to answer."
+    ]
+  ],
+  "story_reveal_walter": [
+    [
+      "Protagonist",
+      "The company paying for Daniel's room is involved in the redevelopment. You authorized keeping his things there."
+    ],
+    [
+      "Walter",
+      "I kept a promise. That doesn't mean I knew what every payment was for."
+    ],
+    [
+      "Protagonist",
+      "Then help me understand the part you did know."
+    ],
+    [
+      "Walter",
+      "There were employees at the facility who talked to Daniel. Find out what they told him before you decide what I am."
+    ]
+  ],
+  "story_reveal_adrian": [
+    [
+      "Protagonist",
+      "Northwood was paying for an unavailable room long after Daniel Ward disappeared. It appears in your proposal."
+    ],
+    [
+      "Adrian",
+      "Northwood has held interests here for years. I won't explain records I haven't seen."
+    ],
+    [
+      "Protagonist",
+      "Then understand that I will examine every agreement carefully."
+    ],
+    [
+      "Adrian",
+      "You should. Anyone asking you to sign without reading is asking too much."
+    ]
+  ],
+  "story_evelyn_future": [
+    [
+      "Evelyn",
+      "Vale made an offer for the diner. I'm behind on payments, and the repairs cost more than I have."
+    ],
+    [
+      "Evelyn",
+      "I don't want pity. I need to know if there is a way to keep the doors open."
+    ],
+    [
+      "Protagonist",
+      "We could invest together, arrange a purchase, or cover what you need without changing ownership."
+    ],
+    [
+      "Evelyn",
+      "Or I could leave. People keep telling me how easy that would be."
+    ]
+  ],
+  "story_interviews": [
+    [
+      "Public industrial interview register",
+      "Daniel Ward interviewed several former employees of the industrial facility before his disappearance. One interview is identified by the initials W. B."
+    ],
+    [
+      "Protagonist",
+      "The personnel index should identify that employee."
+    ]
+  ],
+  "story_walter_interview": [
+    [
+      "Personnel index",
+      "Walter Bennett — former maintenance employee. Interviewed by Daniel Ward."
+    ],
+    [
+      "Protagonist",
+      "Walter wasn't only keeping the room. He was one of the people Daniel came here to speak to."
+    ]
+  ],
+  "story_walter_admission": [
+    [
+      "Walter",
+      "I left things out when they asked me what Daniel had been doing. I helped keep information out of the original investigation."
+    ],
+    [
+      "Protagonist",
+      "Because someone paid you?"
+    ],
+    [
+      "Walter",
+      "I was afraid of what it would do to my family. That was my reason. Other people had their own."
+    ],
+    [
+      "Walter",
+      "It doesn't make what I did right. But don't give everyone the same motive because it makes a cleaner story."
+    ]
+  ],
+  "story_investors": [
+    [
+      "Adrian",
+      "Your businesses are becoming part of this town's future. I can introduce investors and open the commercial property portfolio to you."
+    ],
+    [
+      "Adrian",
+      "An additional $2,000 would carry a twenty percent share of future commercial profits. You can also proceed without my financing."
+    ],
+    [
+      "Protagonist",
+      "And if the records give me a stronger negotiating position?"
+    ],
+    [
+      "Adrian",
+      "Then propose terms. Five percent for $1,000, if you have established the connection and intend to use it."
+    ]
+  ],
+  "story_noah": [
+    [
+      "Noah",
+      "I keep looking at bus times. There's work elsewhere, and I'm tired of waiting for the next promise here."
+    ],
+    [
+      "Protagonist",
+      "Would you want to stay if things changed?"
+    ],
+    [
+      "Noah",
+      "Maybe. But I don't want to owe someone the rest of my life for helping me through a bad month."
+    ]
+  ],
+  "story_noah_regular": [
+    [
+      "Noah",
+      "Coffee is still affordable. So I come here and pretend that means the whole town is doing fine."
+    ],
+    [
+      "Noah",
+      "Evelyn knows when to talk and when to let a person sit."
+    ]
+  ],
+  "story_confidentiality": [
+    [
+      "Private remittances",
+      "Payments to the previous owner were described as consideration for keeping specified information confidential."
+    ],
+    [
+      "Protagonist",
+      "They accepted money. The letters don't say they knew everything, and they don't erase the choice they made."
+    ]
+  ],
+  "story_article": [
+    [
+      "Claire",
+      "I'm preparing the article. The documents you found could seriously damage the redevelopment company's reputation."
+    ],
+    [
+      "Claire",
+      "Jobs, investment, your own businesses—there will be consequences. Keeping it quiet has consequences too."
+    ],
+    [
+      "Claire",
+      "I need your decision about the documents. We can publish, hold them, seek stronger evidence, or you can take this to Adrian privately."
+    ]
+  ],
+  "story_article_adrian": [
+    [
+      "Protagonist",
+      "Claire has a story. I have documents supporting parts of it. Before I decide what to share, I want you to account for these arrangements."
+    ],
+    [
+      "Adrian",
+      "I'll agree to an independent review of the transactions. I cannot promise that every investor stays, or that every person welcomes the answers."
+    ],
+    [
+      "Protagonist",
+      "Then put that commitment in writing. I am keeping my copies."
+    ]
+  ],
+  "story_stronger_evidence": [
+    [
+      "Worker correspondence",
+      "Independent letters confirm the remittance dates and describe separate efforts to keep information out of public view. The accounts disagree about motives and about Daniel's final movements."
+    ],
+    [
+      "Protagonist",
+      "This corroborates the financial arrangements. It still doesn't resolve Daniel's disappearance."
+    ]
+  ],
+  "story_owner_testimony": [
+    [
+      "Unsent statement",
+      "The previous owner had been preparing to speak publicly about their own involvement in the town's financial arrangements. Included are access authorizations for the former facility and records held at several former residents' properties."
+    ],
+    [
+      "Protagonist",
+      "They meant to tell people what they had done. They never got the chance."
+    ],
+    [
+      "Journal",
+      "Some accepted money. Some protected their families. Some feared losing their livelihoods. Others exploited the situation. These were separate choices made over many years; Daniel's fate remains unresolved."
+    ]
+  ],
+  "story_private_evelyn": [
+    [
+      "Evelyn",
+      "Your relative wanted to put things right. I told them involving you would only pass the burden along."
+    ],
+    [
+      "Evelyn",
+      "I knew they were afraid. I didn't know every reason. If you want the truth, leave room for what people don't know as well as what they won't say."
+    ]
+  ],
+  "story_food": [
+    [
+      "Evelyn",
+      "Coffee's three dollars. Pie and coffee is eight; a hot meal is twelve. What can I bring you?"
+    ]
+  ],
+  "story_help": [
+    [
+      "Evelyn",
+      "If you're offering, those cups by the window need clearing. You don't have to buy a piece of the place to help."
+    ]
+  ],
+  "story_clear_tables": [
+    [
+      "Protagonist",
+      "You gather the used cups and clear the table, giving Evelyn a little more time behind the counter."
+    ],
+    [
+      "Evelyn",
+      "Thank you, sweetheart. Small things count too."
+    ]
+  ],
+  "story_rest": [
+    [
+      "Reception",
+      "You can rest until the following morning. Existing bookings and employees keep operating while time passes."
+    ]
+  ],
+  "story_warehouse": [
+    [
+      "Commercial prospectus",
+      "Northwood Warehouse — asking price $2,000. A modest operating property, with returns exposed to local commercial confidence and any investor profit share you accepted."
+    ]
+  ],
+  "story_locked_facility": [
+    [
+      "Industrial gate",
+      "Access is restricted. The previous owner's final correspondence may contain written authorization."
+    ]
+  ],
+  "story_facility": [
+    [
+      "Industrial records",
+      "The surviving records show different agreements made at different times. Worker accounts, payments and ownership changes do not point to one shared motive."
+    ],
+    [
+      "Protagonist",
+      "Daniel interviewed people here. I can follow the records without pretending I already know how his story ended."
+    ]
+  ],
+  "story_locked_property": [
+    [
+      "Private archive",
+      "The records are held under the former owner's authority. You need their written authorization."
+    ]
+  ],
+  "story_property": [
+    [
+      "Former resident's archive",
+      "Letters describe mortgage pressure, threatened job losses and opportunities that benefited the people arranging them. Some people were afraid; others saw a chance to profit."
+    ],
+    [
+      "Protagonist",
+      "Understanding a reason isn't the same as excusing a choice."
+    ]
+  ]
+}

@@ -1,30 +1,17 @@
-# Evergreen Ventures — Unreal Engine migration
+# Evergreen Ventures — Unreal Engine
 
-This is a **separate Unreal project**. The original Unity project and its GitHub repository remain the reference implementation and are not replaced by this repository.
+This workspace contains the Unreal Engine version of Evergreen Ventures. The Unity project and its builds have been removed.
 
-## Current state
+The updated diner release is still being verified. The [GitHub releases page](https://github.com/eflynn24/Unreal_Game/releases) will contain the Windows download when verification is complete; the earlier draft contains an obsolete build and is not the diner update.
 
-- Unreal project: `EvergreenVentures.uproject` (native C++ project, Win64 target, Unreal Engine 5.8 association).
-- C++ foundation: third-person input/camera shell and versioned portfolio save subsystem.
-- Migration tools: Unity asset inventory generator and a Unity Editor scene hierarchy exporter.
-- Migration data: 889 Unity assets inventoried with Unity GUIDs, candidate transfer actions, and license review notes.
-- Content and gameplay: not yet imported or playable. The engine/editor must be installed to generate project files, compile, author assets/Blueprints, and validate in PIE.
+The current Windows build is `C:\Users\elain\UnrealBuild\Evergreen-Diner-MetaHumanFix-20261218\Windows\EvergreenVentures.exe`. Launch it with the desktop shortcut **Evergreen Ventures - Diner Update**, which keeps campaign saves in `C:\Users\elain\AppData\Local\EvergreenVentures\Saved\SaveGames`. Keep the complete `Windows` folder together; the small launcher `.exe` needs the packaged game data.
 
-## Engine selection
+Open `EvergreenVentures.uproject` with Unreal Engine 5.8.4. The game starts in `/Game/Evergreen/Maps/DesertLantern_Motel`.
 
-This project targets the **UE 5.8 line** (`EngineAssociation: 5.8`). Epic released UE 5.9 on December 10, 2026, so it is only two days old at this migration checkpoint. UE 5.8.4 is the selected starting point because it is the latest 5.8 hotfix and the Game Animation Sample has a 5.8 release. Re-evaluate the engine and plugin matrix after the first vertical slice; do not convert the project to 5.9 until it builds, runs the sample, and preserves the migration content. See `MigrationDocs/EngineAndTooling.md`.
+The source and content were consolidated from the current Windows ReceptionMilestone project, including its MetaHumans, vehicles, motel, regional content, and narrative assets. `Reference/` contains retained artwork and unimported Unreal assets.
 
-## Open on Windows
+For Windows compilation, use a local NTFS project directory. The current build mirror is `C:\Users\elain\UnrealBuild\EvergreenVentures-ReceptionMilestone`.
 
-1. Install Unreal Engine **5.8.4** through Epic Games Launcher and install Visual Studio 2022 with the C++ desktop/game workloads and Windows SDK.
-2. Right-click `EvergreenVentures.uproject` and choose **Generate Visual Studio project files**.
-3. Build `EvergreenVenturesEditor` in Development Editor / Win64, then open the `.uproject` in Unreal Editor.
-4. Add a project map and Blueprint child classes only after the C++ target compiles cleanly.
+`Builds/UnrealWindows` contains an older build and is not the version receiving these changes.
 
-The project currently has no `.umap` or content assets, so a successful editor build alone will not constitute the motel vertical slice. Migration acceptance and the next checkpoints are in `MigrationDocs/MigrationTracker.md`.
-
-## Preserve the Unity reference
-
-The original checkout was snapshotted at commit `788b54dde58dd2c2e45f3c5dd87eca35fbf15102`, including its dirty worktree, repository history, project builds, latest local WebGL build, and active PlayerPrefs save. The separate backup folder includes `MIGRATION_BASELINE.md` with restore notes.
-
-Unity remains authoritative until equivalent behavior is verified in the Unreal vertical slice. Do not delete or rewrite the Unity repository as part of this migration.
+The diner introduction, Claire's request, and their save/load checkpoint have passed gameplay tests. All six assembled MetaHumans pass asset-reference validation, and the repaired diner hair bindings have been inspected in gameplay. Full road traversal and the complete return journey are still under verification. See [the rendering repair notes](Documentation/MetaHumanRenderingFix.md) and [the environment milestone](Documentation/EnvironmentMilestone.md). Packaging does not establish that the entire milestone is complete.

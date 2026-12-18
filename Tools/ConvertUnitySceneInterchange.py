@@ -94,6 +94,12 @@ def convert(source: dict) -> dict:
             converted["unrealWorldPositionCm"] = to_ue_position(actor.get("worldPositionMeters", {}))
             converted["unrealWorldRotation"] = to_ue_rotation(actor.get("worldRotation", {}))
             converted["unrealWorldScale"] = to_ue_scale(actor.get("worldScale", {}))
+            converted["unrealLocalPositionCm"] = to_ue_position(actor.get("localPositionMeters", {}))
+            converted["unrealLocalRotation"] = to_ue_rotation(actor.get("localRotation", {}))
+            converted["unrealLocalScale"] = to_ue_scale(actor.get("localScale", {}))
+            terrain = actor.get("terrainData")
+            if isinstance(terrain, dict) and terrain.get("terrainSizeMeters"):
+                terrain["terrainSizeCentimeters"] = to_ue_position(terrain["terrainSizeMeters"])
             scene_out["actors"].append(converted)
         output["scenes"].append(scene_out)
 

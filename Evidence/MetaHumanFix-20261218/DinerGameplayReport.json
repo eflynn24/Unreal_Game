@@ -1,0 +1,93 @@
+﻿{
+	"devices": [
+		{
+			"deviceName": "ELAINA",
+			"instance": "E7478E6A4801A0D7A33570B82058DE2D",
+			"instanceName": "ELAINA-29208",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (26H2) [10.0.26300.10251] ",
+			"model": "Default",
+			"gPU": "NVIDIA GeForce RTX 5080",
+			"cPUModel": "AMD Ryzen 7 9850X3D 8-Core Processor           ",
+			"rAMInGB": 32,
+			"renderMode": "D3D12_SM5",
+			"rHI": "D3D12 (SM5)",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.12.18-19.35.56",
+	"succeeded": 0,
+	"succeededWithWarnings": 1,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 44.381980895996094,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "DinerIntroduction",
+			"fullTestPath": "Evergreen.Journey.DinerIntroduction",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"E7478E6A4801A0D7A33570B82058DE2D"
+			],
+			"duration": 44.381980895996094,
+			"dateTime": "2026.12.18-19.35.12",
+			"entries": [
+				{
+					"event":
+					{
+						"type": "Warning",
+						"message": "LogCrowdFollowing: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.18-19.35.12"
+				},
+				{
+					"event":
+					{
+						"type": "Warning",
+						"message": "LogTemp: Could not install Evergreen Enhanced Input mapping: controller=None localPlayer=None",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.18-19.35.14"
+				},
+				{
+					"event":
+					{
+						"type": "Info",
+						"message": "Diner fixture starts outside the entrance after the envelope; entry, characters, choices and persistence use gameplay.",
+						"context": "",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.18-19.35.14"
+				},
+				{
+					"event":
+					{
+						"type": "Warning",
+						"message": "LogCrowdFollowing: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance",
+						"context": "log",
+						"artifact": "00000000000000000000000000000000"
+					},
+					"filename": "",
+					"lineNumber": -1,
+					"timestamp": "2026.12.18-19.35.56"
+				}
+			],
+			"warnings": 3,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}

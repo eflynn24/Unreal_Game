@@ -1,0 +1,149 @@
+{
+  "characters": [
+    {
+      "name": "Ellie",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Ellie/Grooms/Hair_S_BobLayered.Hair_S_BobLayered",
+          "binding": "/Game/MetaHumans/Ellie/Grooms/Hair_S_BobLayered_Binding.Hair_S_BobLayered_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Ellie/Grooms/Eyebrows_M_SlightArch.Eyebrows_M_SlightArch",
+          "binding": "/Game/MetaHumans/Ellie/Grooms/Eyebrows_M_SlightArch_Binding.Eyebrows_M_SlightArch_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyelashes",
+          "asset": "/Game/MetaHumans/Ellie/Grooms/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+          "binding": "/Game/MetaHumans/Ellie/Grooms/Eyelashes_L_ThickCurl_Binding.Eyelashes_L_ThickCurl_Binding",
+          "cards": 0
+        }
+      ]
+    },
+    {
+      "name": "Dean",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Dean/Grooms/Hair_S_BobLayered.Hair_S_BobLayered",
+          "binding": "/Game/MetaHumans/Dean/Grooms/Hair_S_BobLayered_Binding.Hair_S_BobLayered_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Dean/Grooms/Eyebrows_M_Messy.Eyebrows_M_Messy",
+          "binding": "/Game/MetaHumans/Dean/Grooms/Eyebrows_M_Messy_Binding.Eyebrows_M_Messy_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyelashes",
+          "asset": "/Game/MetaHumans/Dean/Grooms/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+          "binding": "/Game/MetaHumans/Dean/Grooms/Eyelashes_S_Sparse_Binding.Eyelashes_S_Sparse_Binding",
+          "cards": 0
+        },
+        {
+          "component": "Mustache",
+          "asset": "/Game/MetaHumans/Dean/Grooms/Mustache_L_Wavy.Mustache_L_Wavy",
+          "binding": "/Game/MetaHumans/Dean/Grooms/Mustache_L_Wavy_Binding.Mustache_L_Wavy_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Beard",
+          "asset": "/Game/MetaHumans/Dean/Grooms/Goatee_L_Wavy.Goatee_L_Wavy",
+          "binding": "/Game/MetaHumans/Dean/Grooms/Goatee_L_Wavy_Binding.Goatee_L_Wavy_Binding",
+          "cards": 2
+        }
+      ]
+    },
+    {
+      "name": "Kellan",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Kellan/MaleHair/Hair/Hair_S_360Waves.Hair_S_360Waves",
+          "binding": "/Game/MetaHumans/Kellan/MaleHair/GroomBinding/Hair_S_360Waves_m_med_nrw_head_skmesh_Face_Archetype_Binding.Hair_S_360Waves_m_med_nrw_head_skmesh_Face_Archetype_Binding",
+          "cards": 5
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Kellan/MaleHair/Hair/Eyebrows_M_Full.Eyebrows_M_Full",
+          "binding": "/Game/MetaHumans/Kellan/MaleHair/GroomBinding/Eyebrows_M_Full_m_head_Archetype_Binding.Eyebrows_M_Full_m_head_Archetype_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyelashes",
+          "asset": "/Game/MetaHumans/Kellan/MaleHair/Hair/Eyelashes_S_Sparse.Eyelashes_S_Sparse",
+          "binding": "/Game/MetaHumans/Kellan/MaleHair/GroomBinding/Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding.Eyelashes_S_Sparse_m_med_nrw_head_skmesh_Face_Archetype_Binding",
+          "cards": 0
+        },
+        {
+          "component": "Mustache",
+          "asset": "/Game/MetaHumans/Kellan/MaleHair/Hair/Mustache_S_Stubble.Mustache_S_Stubble",
+          "binding": "/Game/MetaHumans/Kellan/MaleHair/GroomBinding/Mustache_S_Stubble_m_head_Archetype_Binding.Mustache_S_Stubble_m_head_Archetype_Binding",
+          "cards": 0
+        }
+      ]
+    },
+    {
+      "name": "Hannah",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Hannah/Grooms/Hair_M_BobMessy.Hair_M_BobMessy",
+          "binding": "/Game/MetaHumans/Hannah/Grooms/Hair_M_BobMessy_Binding.Hair_M_BobMessy_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Hannah/Grooms/Eyebrows_L_Shaded.Eyebrows_L_Shaded",
+          "binding": "/Game/MetaHumans/Hannah/Grooms/Eyebrows_L_Shaded_Binding.Eyebrows_L_Shaded_Binding",
+          "cards": 2
+        },
+        {
+          "component": "Eyelashes",
+          "asset": "/Game/MetaHumans/Hannah/Grooms/Eyelashes_L_ThickCurl.Eyelashes_L_ThickCurl",
+          "binding": "/Game/MetaHumans/Hannah/Grooms/Eyelashes_L_ThickCurl_Binding.Eyelashes_L_ThickCurl_Binding",
+          "cards": 0
+        }
+      ]
+    },
+    {
+      "name": "Evelyn",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Evelyn/Grooms/Hair_S_Pixie.Hair_S_Pixie",
+          "binding": "/Game/MetaHumans/Evelyn/Grooms/Hair_S_Pixie_Binding.Hair_S_Pixie_Binding",
+          "cards": 1
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Evelyn/Grooms/Eyebrows_M_Thin.Eyebrows_M_Thin",
+          "binding": null,
+          "cards": 1
+        }
+      ]
+    },
+    {
+      "name": "Claire",
+      "grooms": [
+        {
+          "component": "Hair",
+          "asset": "/Game/MetaHumans/Claire/Grooms/Hair_M_BobStraight.Hair_M_BobStraight",
+          "binding": "/Game/MetaHumans/Claire/Grooms/Hair_M_BobStraight_Binding.Hair_M_BobStraight_Binding",
+          "cards": 1
+        },
+        {
+          "component": "Eyebrows",
+          "asset": "/Game/MetaHumans/Claire/Grooms/Eyebrows_M_Messy.Eyebrows_M_Messy",
+          "binding": null,
+          "cards": 1
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
